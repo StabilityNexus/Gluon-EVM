@@ -34,6 +34,8 @@ Common configuration:
   requirements. Its deployed runtime is 24,560 bytes.
 - ETC therefore has different bytecode despite using the same
   Solidity source and Factory constructor configuration.
+- CI checks the Shanghai build sizes too. Run the same check locally with
+  `FOUNDRY_SOLC_VERSION=0.8.30 forge build --sizes --evm-version shanghai`.
 - Factory deployment receipts and configuration were checked on-chain.
   Solidity source verification was completed on the respective explorers.
 - These Factory-only deployments do not establish that Reactor creation,

@@ -41,6 +41,11 @@ jobs:
           forge build --sizes
         id: build
 
+      - name: Run Forge build for Shanghai (Ethereum Classic)
+        run: |
+          forge build --sizes --evm-version shanghai --out out-shanghai --cache-path cache-shanghai
+        id: build-shanghai
+
       - name: Run Forge tests
         run: |
           forge test -vvv
